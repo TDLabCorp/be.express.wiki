@@ -19,3 +19,14 @@ interface ErrorResponse {
 ```
 type ErrorCode = 'NotMatchPassword' | 'SignInFailure' | 'RuntimeException' 'DatabaseIsGone';
 ```
+
+### SignInResponse
+```
+interface SignInResponse extends Response {
+  id: UniqueId;
+  user_id: string;
+  name: string;
+}
+```
+
+
