@@ -17,7 +17,7 @@ interface ErrorResponse {
 
 ### ErrorCode
 ```
-type ErrorCode = 'NotMatchPassword' | 'SignInFailure' | 'RuntimeException' 'DatabaseIsGone';
+type ErrorCode = 'NotMatchPassword' | 'SignInFailure' | 'RuntimeException' | 'DatabaseIsGone' | 'NotAllowPermit' ;
 ```
 
 ### SignInResponse
