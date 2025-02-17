@@ -3,7 +3,8 @@
 ```
 interface Response {
   success: boolean;
-  command: string; 
+  command: string;
+  body?: any;
 }
 ```
 
@@ -23,9 +24,11 @@ type ErrorCode = 'NotMatchPassword' | 'SignInFailure' | 'RuntimeException' | 'Da
 ### SignInResponse
 ```
 interface SignInResponse extends Response {
-  id: UniqueId;
-  user_id: string;
-  name: string;
+  body: {
+    id: UniqueId;
+    user_id: string;
+    name: string;
+  }
 }
 ```
 
